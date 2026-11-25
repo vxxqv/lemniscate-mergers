@@ -1,5 +1,7 @@
 # Quantitative lemniscate mergers near clustered zeros
 
+[Versioned research archive](https://doi.org/10.5281/zenodo.23889014)
+
 Reproducible code and data, version 0.1.0.
 
 **Author:** Vivaan Patni, Independent Researcher, Dubai, UAE  
@@ -72,3 +74,7 @@ main branch were updated after the DOI was registered.
 OpenAI ChatGPT/Codex substantially assisted derivations, code, experiments,
 figures, source checking and drafting. Generated plots use explicit formulas
 and recorded numerical results. No independent mathematical reviewer is claimed.
+
+## License
+
+The [MIT License](LICENSE) covers project-authored source code and its software documentation. Research figures, numerical data, and archive deposits retain their separate terms.
