@@ -1,0 +1,28 @@
+name: Verify retained mathematics
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Check the archived computations
+        run: python tests/check_mathematics.py
+      - name: Verify the retained check record
+        run: git diff --exit-code -- records/orthogonal_checks.json

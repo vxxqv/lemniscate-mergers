@@ -1,5 +1,7 @@
 # Quantitative lemniscate mergers near clustered zeros
 
+[![Verify retained mathematics](https://github.com/vxxqv/lemniscate-mergers/actions/workflows/verify.yml/badge.svg)](https://github.com/vxxqv/lemniscate-mergers/actions/workflows/verify.yml)
+
 [Versioned research archive](https://doi.org/10.5281/zenodo.23889014)
 
 Reproducible code and data, version 0.1.0.
@@ -33,6 +35,9 @@ The retained final scientific run is `computations/main-003`. Use a new output
 directory when reproducing it. Figures and the consistency checks deliberately
 read that retained run; change the `DATA` constant in `src/figures.py` explicitly
 to inspect a new run. The scientific experiment uses deterministic inputs.
+
+GitHub Actions runs the finite mathematics checks under Python 3.12 and verifies
+that their output matches the archived check record.
 
 ## Recorded results
 
