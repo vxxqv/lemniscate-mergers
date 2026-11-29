@@ -38,6 +38,7 @@ to inspect a new run. The scientific experiment uses deterministic inputs.
 
 GitHub Actions runs the finite mathematics checks under Python 3.12 and verifies
 that their output matches the archived check record.
+See [Contributing](CONTRIBUTING.md) for the checks to run before sharing a change.
 
 ## Recorded results
 
