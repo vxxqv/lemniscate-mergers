@@ -1,5 +1,7 @@
 # Quantitative lemniscate mergers near clustered zeros
 
+[![Verify retained mathematics](https://github.com/vxxqv/lemniscate-mergers/actions/workflows/verify.yml/badge.svg)](https://github.com/vxxqv/lemniscate-mergers/actions/workflows/verify.yml)
+
 [Versioned research archive](https://doi.org/10.5281/zenodo.23889014)
 
 Reproducible code and data, version 0.1.0.
@@ -34,6 +36,10 @@ directory when reproducing it. Figures and the consistency checks deliberately
 read that retained run; change the `DATA` constant in `src/figures.py` explicitly
 to inspect a new run. The scientific experiment uses deterministic inputs.
 
+GitHub Actions runs the finite mathematics checks under Python 3.12 and verifies
+that their output matches the archived check record.
+See [Contributing](CONTRIBUTING.md) for the checks to run before sharing a change.
+
 ## Recorded results
 
 - 64 critical-center cases, with 63 successful strict localization/value bounds.
@@ -58,8 +64,7 @@ and figures use `main-003`.
 `src/` contains the analytic implementation, deterministic experiment and figure
 code. `tests/` contains orthogonal checks. `figures/` contains editable vector
 exports and PNG previews. `records/` documents the target, proof self-review,
-source checks and limitations. No reuse license has been selected by the author. The manuscript PDF is
-distributed separately.
+source checks and limitations. The manuscript PDF is distributed separately.
 
 ## Citation and archive status
 
