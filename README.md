@@ -64,8 +64,7 @@ and figures use `main-003`.
 `src/` contains the analytic implementation, deterministic experiment and figure
 code. `tests/` contains orthogonal checks. `figures/` contains editable vector
 exports and PNG previews. `records/` documents the target, proof self-review,
-source checks and limitations. No reuse license has been selected by the author. The manuscript PDF is
-distributed separately.
+source checks and limitations. The manuscript PDF is distributed separately.
 
 ## Citation and archive status
 
